@@ -1,0 +1,104 @@
+.content {
+    margin-left: 300px;
+    text-align: center;
+}
+
+.image-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card img {
+    width: 220px;
+    height: 220px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+.card img:hover {
+    transform: scale(1.05);
+}
+
+/* Chocolate Carousel */
+.carousel {
+    margin-top: 20px;
+    background: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    max-width: 1000px;
+    margin-left: 5rem;
+    margin-right: auto;
+}
+
+.carousel table td {
+    text-align: center;
+}
+
+.carousel img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.carousel img:hover {
+    transform: scale(1.1);
+}
+
+/* Links */
+a {
+    color: #5c3d2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    margin-left: 400px;
+    color: bisque;
+    text-align: center;
+    border-radius: 5px;
+    position: fixed;
+    bottom: 0;
+    width: calc(100% - 270px);
+}
+.header {
+    text-align: center;
+    margin-left: 10px;
+}
+.header {
+    width: 1500px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+}
+.header h1 {
+    font-size: 28px;
+    color: darkgreen;
+    margin-left: -100px;
+}
+
+/* Contact Section */
+h2 {
+    color: darkgreen;
+    margin-left: 120px;
+}
+
+p {
+    font-size: 18px;
+    margin: 5px 0;
+    margin-left: 150px;
+}
+
+/* Image Styling */
+img {
+    border-radius: 10px;
+    margin-left: 120px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}

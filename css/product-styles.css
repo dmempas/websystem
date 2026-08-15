@@ -1,0 +1,93 @@
+.content {
+    margin-left: 300px;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: -20px;
+}
+
+.image-container {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card img {
+    width: 220px;
+    height: 220px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+/* Chocolate Carousel */
+.carousel {
+    background: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    max-width: 1000px;
+    margin-left: 250px;
+    margin-right: auto;
+}
+
+.carousel table td {
+    text-align: center;
+}
+
+.carousel img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.carousel img:hover {
+    transform: scale(1.1);
+}
+
+.header {
+    width: 1500px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+}
+
+.header img {
+    margin-left: 10px;
+    margin-top: 0.5rem;
+}
+
+/* Links */
+a {
+    color: #5c3d2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    padding-top: 10rem;
+}
+
+/* Footer */
+.footer {
+    margin-left: 400px;
+    color: bisque;
+    text-align: center;
+    border-radius: 5px;
+    position: fixed;
+    bottom: 0;
+    width: calc(100% - 270px);
+}
